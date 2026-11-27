@@ -10,3 +10,6 @@ venv/
 dist/
 build/
 *.log
+
+# Local scratch notes, never committed
+tmp/
