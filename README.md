@@ -2,13 +2,14 @@
 
 Projects built on [GMI Cloud](https://www.gmicloud.ai) as part of the GMI Clouders program.
 
-Each project lives in its own numbered folder (`01-name/`, `02-name/`, ...) with its own README: what it does, how to run it, and a link to the demo post.
+Each project lives in its own repo, so each one is a clean public link of its own. This repo is the index.
 
 ## Projects
 
-| # | Project | Demo |
-|---|---------|------|
-| - | - | - |
+| # | Project | What it does | Repo | Demo post |
+|---|---------|--------------|------|-----------|
+| 1 | Tutorial Video Skill | Turns any topic into a video tutorial | [gmi-tutorial-video-skill](https://github.com/ankitaggarwal/gmi-tutorial-video-skill) | - |
+| 2 | Kids Comic Maker | Makes a comic for your kid | [gmi-kids-comic-maker](https://github.com/ankitaggarwal/gmi-kids-comic-maker) | - |
 
 ## Contributing
 
